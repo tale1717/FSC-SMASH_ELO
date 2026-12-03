@@ -26,6 +26,17 @@ async function load() {
     $('game-status').textContent = report ? 'Confirmed game details · Games shown in the order played.' : exists ?
       'Game details are awaiting review or no longer match the official result. They are excluded from statistics.' :
       'Game details unavailable. Characters, stages, and game order were not recorded for this set.';
+    const partial = event?.partialGameReports?.find(r => r.match === match.id && r.tournament === match.tournament);
+    if (!report && partial?.games?.length === match.winnerScore + match.loserScore &&
+        partial.games.every(g => ids.every(id => typeof g.characters?.[id] === 'string'))) {
+      $('game-status').textContent = 'The set score is confirmed. Individual game winners were not recorded.';
+      for (const game of partial.games) {
+        const block = document.createElement('article'); block.className = 'game-record';
+        block.append(text('h3', `Game ${game.number} · ${game.stage}`));
+        for (const id of ids) block.append(text('p', `${name(id)} · ${game.characters[id]}`));
+        $('set-games').append(block);
+      }
+    }
     if (report) for (const game of report.games) {
       $('game-sequence').append(text('span', `Game ${game.number}: ${name(game.winner)} wins`));
       const block = document.createElement('article'); block.className = 'game-record';
