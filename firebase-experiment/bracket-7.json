@@ -1,0 +1,1620 @@
+{
+ "event": {
+  "id": "manual:ife8ei5",
+  "slug": "ife8ei5",
+  "name": "FSC Fall Bracket #7",
+  "started": "2026-12-02T00:00:00-05:00",
+  "datePrecision": "day"
+ },
+ "participants": [
+  "Alucard",
+  "Beans",
+  "Big Ant",
+  "CoveredinRice",
+  "Frostmeiser",
+  "ItsChris457",
+  "Jermball",
+  "Lavolon",
+  "LeafyHydra15",
+  "Louie",
+  "MSCard",
+  "MVQ",
+  "Never",
+  "SMT",
+  "Tal_Dave",
+  "Tanuki",
+  "Thomas",
+  "VB3",
+  "Wildogz",
+  "Z3non",
+  "Zander"
+ ],
+ "matches": [
+  {
+   "id": "manual:ife8ei5:1",
+   "order": 1,
+   "winner": "ItsChris457",
+   "loser": "Z3non",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:2",
+   "order": 2,
+   "winner": "Zander",
+   "loser": "Beans",
+   "winnerScore": 2,
+   "loserScore": 1
+  },
+  {
+   "id": "manual:ife8ei5:3",
+   "order": 3,
+   "winner": "CoveredinRice",
+   "loser": "Frostmeiser",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:4",
+   "order": 4,
+   "winner": "MSCard",
+   "loser": "LeafyHydra15",
+   "winnerScore": 2,
+   "loserScore": 1
+  },
+  {
+   "id": "manual:ife8ei5:5",
+   "order": 5,
+   "winner": "Tanuki",
+   "loser": "Big Ant",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:6",
+   "order": 6,
+   "winner": "Tal_Dave",
+   "loser": "Alucard",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:7",
+   "order": 7,
+   "winner": "Never",
+   "loser": "MVQ",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:8",
+   "order": 8,
+   "winner": "Jermball",
+   "loser": "Lavolon",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:9",
+   "order": 9,
+   "winner": "Wildogz",
+   "loser": "ItsChris457",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:10",
+   "order": 10,
+   "winner": "SMT",
+   "loser": "Zander",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:11",
+   "order": 11,
+   "winner": "Thomas",
+   "loser": "CoveredinRice",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:12",
+   "order": 12,
+   "winner": "VB3",
+   "loser": "MSCard",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:13",
+   "order": 13,
+   "winner": "Louie",
+   "loser": "Tanuki",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:14",
+   "order": 14,
+   "winner": "Alucard",
+   "loser": "Big Ant",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:15",
+   "order": 15,
+   "winner": "MVQ",
+   "loser": "Beans",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:16",
+   "order": 16,
+   "winner": "Lavolon",
+   "loser": "Z3non",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:17",
+   "order": 17,
+   "winner": "CoveredinRice",
+   "loser": "LeafyHydra15",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:18",
+   "order": 18,
+   "winner": "MSCard",
+   "loser": "Frostmeiser",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:19",
+   "order": 19,
+   "winner": "Alucard",
+   "loser": "ItsChris457",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:20",
+   "order": 20,
+   "winner": "Tanuki",
+   "loser": "Lavolon",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:21",
+   "order": 21,
+   "winner": "CoveredinRice",
+   "loser": "Zander",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:22",
+   "order": 22,
+   "winner": "MVQ",
+   "loser": "MSCard",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:23",
+   "order": 23,
+   "winner": "Wildogz",
+   "loser": "Tal_Dave",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:24",
+   "order": 24,
+   "winner": "SMT",
+   "loser": "Thomas",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:25",
+   "order": 25,
+   "winner": "VB3",
+   "loser": "Never",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:26",
+   "order": 26,
+   "winner": "Louie",
+   "loser": "Jermball",
+   "winnerScore": 2,
+   "loserScore": 1
+  },
+  {
+   "id": "manual:ife8ei5:27",
+   "order": 27,
+   "winner": "Tal_Dave",
+   "loser": "MVQ",
+   "winnerScore": 2,
+   "loserScore": 1
+  },
+  {
+   "id": "manual:ife8ei5:28",
+   "order": 28,
+   "winner": "Thomas",
+   "loser": "Tanuki",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:29",
+   "order": 29,
+   "winner": "Alucard",
+   "loser": "Never",
+   "winnerScore": 2,
+   "loserScore": 1
+  },
+  {
+   "id": "manual:ife8ei5:30",
+   "order": 30,
+   "winner": "Jermball",
+   "loser": "CoveredinRice",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:31",
+   "order": 31,
+   "winner": "Thomas",
+   "loser": "Tal_Dave",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:32",
+   "order": 32,
+   "winner": "Jermball",
+   "loser": "Alucard",
+   "winnerScore": 2,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:33",
+   "order": 33,
+   "winner": "Wildogz",
+   "loser": "SMT",
+   "winnerScore": 3,
+   "loserScore": 2
+  },
+  {
+   "id": "manual:ife8ei5:34",
+   "order": 34,
+   "winner": "VB3",
+   "loser": "Louie",
+   "winnerScore": 3,
+   "loserScore": 1
+  },
+  {
+   "id": "manual:ife8ei5:35",
+   "order": 35,
+   "winner": "Jermball",
+   "loser": "SMT",
+   "winnerScore": 3,
+   "loserScore": 1
+  },
+  {
+   "id": "manual:ife8ei5:36",
+   "order": 36,
+   "winner": "Thomas",
+   "loser": "Louie",
+   "winnerScore": 3,
+   "loserScore": 1
+  },
+  {
+   "id": "manual:ife8ei5:37",
+   "order": 37,
+   "winner": "Thomas",
+   "loser": "Jermball",
+   "winnerScore": 3,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:38",
+   "order": 38,
+   "winner": "Wildogz",
+   "loser": "VB3",
+   "winnerScore": 3,
+   "loserScore": 2
+  },
+  {
+   "id": "manual:ife8ei5:39",
+   "order": 39,
+   "winner": "VB3",
+   "loser": "Thomas",
+   "winnerScore": 3,
+   "loserScore": 1
+  },
+  {
+   "id": "manual:ife8ei5:40",
+   "order": 40,
+   "winner": "VB3",
+   "loser": "Wildogz",
+   "winnerScore": 3,
+   "loserScore": 0
+  },
+  {
+   "id": "manual:ife8ei5:41",
+   "order": 41,
+   "winner": "Wildogz",
+   "loser": "VB3",
+   "winnerScore": 3,
+   "loserScore": 1
+  }
+ ],
+ "reports": [
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:1",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Battlefield",
+     "winner": "ItsChris457",
+     "characters": {
+      "ItsChris457": "Ridley",
+      "Z3non": "Pokémon Trainer"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "ItsChris457",
+     "characters": {
+      "ItsChris457": "Ridley",
+      "Z3non": "Pokémon Trainer"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:2",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Beans",
+     "characters": {
+      "Zander": "Sora",
+      "Beans": "Mii Gunner"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Smashville",
+     "winner": "Zander",
+     "characters": {
+      "Zander": "Sora",
+      "Beans": "Mii Gunner"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Battlefield",
+     "winner": "Zander",
+     "characters": {
+      "Zander": "Sora",
+      "Beans": "Mii Gunner"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:3",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Unknown",
+     "winner": "CoveredinRice",
+     "characters": {
+      "CoveredinRice": "Sheik",
+      "Frostmeiser": "Duck Hunt"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Unknown",
+     "winner": "CoveredinRice",
+     "characters": {
+      "CoveredinRice": "Sheik",
+      "Frostmeiser": "Duck Hunt"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:4",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "MSCard",
+     "characters": {
+      "MSCard": "Corrin",
+      "LeafyHydra15": "Unknown"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Battlefield",
+     "winner": "LeafyHydra15",
+     "characters": {
+      "MSCard": "Corrin",
+      "LeafyHydra15": "Hero"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Town and City",
+     "winner": "MSCard",
+     "characters": {
+      "MSCard": "Cloud",
+      "LeafyHydra15": "Cloud"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:5",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Tanuki",
+     "characters": {
+      "Tanuki": "Joker",
+      "Big Ant": "Yoshi"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Tanuki",
+     "characters": {
+      "Tanuki": "Joker",
+      "Big Ant": "Yoshi"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:6",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Battlefield",
+     "winner": "Tal_Dave",
+     "characters": {
+      "Tal_Dave": "Ike",
+      "Alucard": "Palutena"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Hollow Bastion",
+     "winner": "Tal_Dave",
+     "characters": {
+      "Tal_Dave": "Ike",
+      "Alucard": "Byleth"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:7",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Never",
+     "characters": {
+      "Never": "Bowser",
+      "MVQ": "Isabelle"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Never",
+     "characters": {
+      "Never": "Bowser",
+      "MVQ": "Isabelle"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:8",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Jermball",
+     "characters": {
+      "Jermball": "Luigi",
+      "Lavolon": "Diddy Kong"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Jermball",
+     "characters": {
+      "Jermball": "Luigi",
+      "Lavolon": "Diddy Kong"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:9",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "ItsChris457": "Ridley"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Final Destination",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "ItsChris457": "Ridley"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:10",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Small Battlefield",
+     "winner": "SMT",
+     "characters": {
+      "SMT": "Mario",
+      "Zander": "Sora"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Small Battlefield",
+     "winner": "SMT",
+     "characters": {
+      "SMT": "Mario",
+      "Zander": "Sora"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:11",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "CoveredinRice": "Sheik"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Battlefield",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "CoveredinRice": "Sheik"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:12",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Kazuya",
+      "MSCard": "Cloud"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Kalos Pokémon League",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Kazuya",
+      "MSCard": "Corrin"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:13",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Louie",
+     "characters": {
+      "Louie": "Mii Brawler",
+      "Tanuki": "Joker"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Louie",
+     "characters": {
+      "Louie": "Mii Brawler",
+      "Tanuki": "Joker"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:14",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Small Battlefield",
+     "winner": "Alucard",
+     "characters": {
+      "Alucard": "Palutena",
+      "Big Ant": "Yoshi"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Small Battlefield",
+     "winner": "Alucard",
+     "characters": {
+      "Alucard": "Palutena",
+      "Big Ant": "Yoshi"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:15",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "MVQ",
+     "characters": {
+      "MVQ": "Isabelle",
+      "Beans": "Roy"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "MVQ",
+     "characters": {
+      "MVQ": "Isabelle",
+      "Beans": "Mii Gunner"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:16",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Lavolon",
+     "characters": {
+      "Lavolon": "Diddy Kong",
+      "Z3non": "Pokémon Trainer"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Lavolon",
+     "characters": {
+      "Lavolon": "Diddy Kong",
+      "Z3non": "Pokémon Trainer"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:17",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Unknown",
+     "winner": "CoveredinRice",
+     "characters": {
+      "CoveredinRice": "Sheik",
+      "LeafyHydra15": "Unknown"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Unknown",
+     "winner": "CoveredinRice",
+     "characters": {
+      "CoveredinRice": "Sheik",
+      "LeafyHydra15": "Unknown"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:18",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "King of Fighters Stadium",
+     "winner": "MSCard",
+     "characters": {
+      "MSCard": "Cloud",
+      "Frostmeiser": "Duck Hunt"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "King of Fighters Stadium",
+     "winner": "MSCard",
+     "characters": {
+      "MSCard": "Cloud",
+      "Frostmeiser": "Duck Hunt"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:19",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Small Battlefield",
+     "winner": "Alucard",
+     "characters": {
+      "Alucard": "Palutena",
+      "ItsChris457": "Ridley"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Small Battlefield",
+     "winner": "Alucard",
+     "characters": {
+      "Alucard": "Palutena",
+      "ItsChris457": "Ridley"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:20",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Tanuki",
+     "characters": {
+      "Tanuki": "Joker",
+      "Lavolon": "Diddy Kong"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Town and City",
+     "winner": "Tanuki",
+     "characters": {
+      "Tanuki": "Joker",
+      "Lavolon": "Diddy Kong"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:21",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Smashville",
+     "winner": "CoveredinRice",
+     "characters": {
+      "CoveredinRice": "Sheik",
+      "Zander": "King K. Rool"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Smashville",
+     "winner": "CoveredinRice",
+     "characters": {
+      "CoveredinRice": "Sheik",
+      "Zander": "King K. Rool"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:22",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "MVQ",
+     "characters": {
+      "MVQ": "Isabelle",
+      "MSCard": "Cloud"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Town and City",
+     "winner": "MVQ",
+     "characters": {
+      "MVQ": "Isabelle",
+      "MSCard": "Corrin"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:23",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "Tal_Dave": "Ike"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Kalos Pokémon League",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "Tal_Dave": "Ike"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:24",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Battlefield",
+     "winner": "SMT",
+     "characters": {
+      "SMT": "Mario",
+      "Thomas": "Cloud"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "SMT",
+     "characters": {
+      "SMT": "Mario",
+      "Thomas": "Cloud"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:25",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Smashville",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Pac-Man",
+      "Never": "Bowser"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Pac-Man",
+      "Never": "Bowser"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:26",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Jermball",
+     "characters": {
+      "Louie": "Mii Brawler",
+      "Jermball": "Luigi"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Louie",
+     "characters": {
+      "Louie": "Mii Gunner",
+      "Jermball": "Luigi"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Louie",
+     "characters": {
+      "Louie": "Mii Gunner",
+      "Jermball": "Luigi"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:27",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "MVQ",
+     "characters": {
+      "Tal_Dave": "Ike",
+      "MVQ": "Isabelle"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Tal_Dave",
+     "characters": {
+      "Tal_Dave": "Ike",
+      "MVQ": "Isabelle"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Hollow Bastion",
+     "winner": "Tal_Dave",
+     "characters": {
+      "Tal_Dave": "Ike",
+      "MVQ": "Isabelle"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:28",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Tanuki": "Joker"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Tanuki": "Joker"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:29",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Alucard",
+     "characters": {
+      "Alucard": "Palutena",
+      "Never": "Bowser"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Town and City",
+     "winner": "Never",
+     "characters": {
+      "Alucard": "Palutena",
+      "Never": "Bowser"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Battlefield",
+     "winner": "Alucard",
+     "characters": {
+      "Alucard": "Palutena",
+      "Never": "Bowser"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:30",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Unknown",
+     "winner": "Jermball",
+     "characters": {
+      "Jermball": "Luigi",
+      "CoveredinRice": "Sheik"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Unknown",
+     "winner": "Jermball",
+     "characters": {
+      "Jermball": "Luigi",
+      "CoveredinRice": "Sheik"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:31",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Town and City",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Tal_Dave": "Ike"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Town and City",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Tal_Dave": "Ike"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:32",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Jermball",
+     "characters": {
+      "Jermball": "Luigi",
+      "Alucard": "Byleth"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Jermball",
+     "characters": {
+      "Jermball": "Luigi",
+      "Alucard": "Palutena"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:33",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "SMT": "King K. Rool"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "SMT",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "SMT": "Mario"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Palutena",
+      "SMT": "Mario"
+     }
+    },
+    {
+     "number": 4,
+     "stage": "Pokémon Stadium 2",
+     "winner": "SMT",
+     "characters": {
+      "Wildogz": "Palutena",
+      "SMT": "Mario"
+     }
+    },
+    {
+     "number": 5,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Palutena",
+      "SMT": "Mario"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:34",
+   "status": "partial",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": null,
+     "characters": {
+      "VB3": "Pac-Man",
+      "Louie": "Mii Brawler"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": null,
+     "characters": {
+      "VB3": "Pac-Man",
+      "Louie": "Mii Brawler"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": null,
+     "characters": {
+      "VB3": "Pac-Man",
+      "Louie": "Mii Brawler"
+     }
+    },
+    {
+     "number": 4,
+     "stage": "Pokémon Stadium 2",
+     "winner": null,
+     "characters": {
+      "VB3": "Pac-Man",
+      "Louie": "Mii Brawler"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:35",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "SMT",
+     "characters": {
+      "Jermball": "Luigi",
+      "SMT": "Mario"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Jermball",
+     "characters": {
+      "Jermball": "Luigi",
+      "SMT": "Mario"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Jermball",
+     "characters": {
+      "Jermball": "Luigi",
+      "SMT": "Mario"
+     }
+    },
+    {
+     "number": 4,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Jermball",
+     "characters": {
+      "Jermball": "Luigi",
+      "SMT": "Mario"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:36",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Louie": "Mii Brawler"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Hollow Bastion",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Louie": "Mii Brawler"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Louie",
+     "characters": {
+      "Thomas": "Cloud",
+      "Louie": "Mii Brawler"
+     }
+    },
+    {
+     "number": 4,
+     "stage": "Battlefield",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Louie": "Mii Brawler"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:37",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Jermball": "Luigi"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Jermball": "Luigi"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Thomas",
+     "characters": {
+      "Thomas": "Cloud",
+      "Jermball": "Luigi"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:38",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "VB3",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "VB3": "Pac-Man"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "VB3": "Pac-Man"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "VB3": "Pac-Man"
+     }
+    },
+    {
+     "number": 4,
+     "stage": "Pokémon Stadium 2",
+     "winner": "VB3",
+     "characters": {
+      "Wildogz": "Zero Suit Samus",
+      "VB3": "Pac-Man"
+     }
+    },
+    {
+     "number": 5,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Palutena",
+      "VB3": "Pac-Man"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:39",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Pac-Man",
+      "Thomas": "Cloud"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Thomas",
+     "characters": {
+      "VB3": "Pac-Man",
+      "Thomas": "Cloud"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Pac-Man",
+      "Thomas": "Cloud"
+     }
+    },
+    {
+     "number": 4,
+     "stage": "Pokémon Stadium 2",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Pac-Man",
+      "Thomas": "Cloud"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:40",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Town and City",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Pac-Man",
+      "Wildogz": "Zero Suit Samus"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Town and City",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Pac-Man",
+      "Wildogz": "Zero Suit Samus"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": "VB3",
+     "characters": {
+      "VB3": "Pac-Man",
+      "Wildogz": "Palutena"
+     }
+    }
+   ]
+  },
+  {
+   "tournament": "manual:ife8ei5",
+   "match": "manual:ife8ei5:41",
+   "status": "confirmed",
+   "games": [
+    {
+     "number": 1,
+     "stage": "Pokémon Stadium 2",
+     "winner": "VB3",
+     "characters": {
+      "Wildogz": "Palutena",
+      "VB3": "Pac-Man"
+     }
+    },
+    {
+     "number": 2,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Palutena",
+      "VB3": "Pac-Man"
+     }
+    },
+    {
+     "number": 3,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Palutena",
+      "VB3": "Pac-Man"
+     }
+    },
+    {
+     "number": 4,
+     "stage": "Pokémon Stadium 2",
+     "winner": "Wildogz",
+     "characters": {
+      "Wildogz": "Palutena",
+      "VB3": "Pac-Man"
+     }
+    }
+   ]
+  }
+ ],
+ "placements": {
+  "Wildogz": 1,
+  "VB3": 2,
+  "Thomas": 3,
+  "Jermball": 4,
+  "Louie": 5,
+  "SMT": 5,
+  "Tal_Dave": 7,
+  "Alucard": 7,
+  "Tanuki": 9,
+  "MVQ": 9,
+  "CoveredinRice": 9,
+  "Never": 9,
+  "Lavolon": 13,
+  "MSCard": 13,
+  "Zander": 13,
+  "ItsChris457": 13,
+  "Z3non": 17,
+  "Beans": 17,
+  "Frostmeiser": 17,
+  "LeafyHydra15": 17,
+  "Big Ant": 17
+ },
+ "skipped": 0
+}
